@@ -1,9 +1,9 @@
 {
-  "version_code": 117,
+  "version_code": 118,
   "version_name": "0.4.0",
-  "apk_url": "https://github.com/overthinkercurious/hisaab-qitaab-releases/releases/latest/download/Hisaab-Qitaab-117.apk",
-  "size_bytes": 8461607,
-  "sha256": "1c1cdaa9aa4a6f0da4dfc8c92cabf473c4d0e2694236f91671f65a7a50c5f328",
-  "created_at": "2026-12-15T14:58:45.260Z",
-  "release_notes": "Official release for Hisaab Qitaab Android App (Build 117)."
+  "apk_url": "https://github.com/overthinkercurious/hisaab-qitaab-releases/releases/latest/download/Hisaab-Qitaab-118.apk",
+  "size_bytes": 8494375,
+  "sha256": "87fe75f71817d95363221918fe715996c4697fa7ecd7a924f58862405bd80ef8",
+  "created_at": "2026-12-17T03:46:55.514Z",
+  "release_notes": "Official release for Hisaab Qitaab Android App (Build 118)."
 }
