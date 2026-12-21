@@ -1,9 +1,9 @@
 {
-  "version_code": 120,
+  "version_code": 121,
   "version_name": "0.4.0",
-  "apk_url": "https://github.com/overthinkercurious/hisaab-qitaab-releases/releases/latest/download/Hisaab-Qitaab-120.apk",
-  "size_bytes": 8432335,
-  "sha256": "7c37c6fcd7a9619f4b14f021ad59b2027ee417410abb2eb29ecc323fc3a13551",
-  "created_at": "2026-12-21T14:15:58.152Z",
-  "release_notes": "Essentials V2 refreshes Home, Ledger, Review and Insights and prevents duplicate payment alerts from counting twice."
+  "apk_url": "https://github.com/overthinkercurious/hisaab-qitaab-releases/releases/latest/download/Hisaab-Qitaab-121.apk",
+  "size_bytes": 8463738,
+  "sha256": "6df4ec2b263739b5f36322b00e09b4f08c8cb97268d5ada0abcf17e16f7b659b",
+  "created_at": "2026-12-21T18:33:38.496Z",
+  "release_notes": "Official release for Hisaab Qitaab Android App (Build 121)."
 }
